@@ -57,9 +57,12 @@
   <p>Plinkbox uses Google Firebase (Analytics, Crashlytics and Remote Config) to fix crashes and understand which parts of the app people enjoy:</p>
   <ul>
     <li><strong>Usage data:</strong> for example "a strip card was shared" or "today's Daily Mend was completed". It contains no names, songs, photos or text you type.</li>
-    <li><strong>Diagnostics:</strong> crash reports and performance data, with an anonymous app-install identifier so crashes can be grouped.</li>
+    <li><strong>Purchases:</strong> that the Workshop Pass was bought, with its product and price. Apple handles the payment.</li>
+    <li><strong>Approximate location:</strong> the country or region, worked out by Google Analytics from a shortened IP address. Plinkbox never uses your iPhone's location services.</li>
+    <li><strong>Diagnostics:</strong> crash reports, performance data and device details such as the model and iOS version.</li>
+    <li><strong>Identifiers:</strong> anonymous identifiers for this installation of the app, so usage and crashes can be counted. Not the advertising identifier.</li>
   </ul>
-  <p>This data is <strong>not linked to you</strong>, is <strong>not used for tracking or advertising</strong>, and is never sold. Plinkbox has no ads. You can turn usage stats off any time in <strong>Settings → Anonymous usage stats</strong>; crash reports stay on so the app can be fixed. Firebase's own handling of this data is described in <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
+  <p>This data is <strong>not linked to you</strong>, is <strong>not used for tracking or advertising</strong>, and is never sold. Plinkbox does not use the advertising identifier (IDFA). Plinkbox has no ads. You can turn usage stats off any time in <strong>Settings → Anonymous usage stats</strong>; crash reports stay on so the app can be fixed. Firebase's own handling of this data is described in <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
 
   <h2>Notifications</h2>
   <p>If you turn on the Daily Mend reminder, Plinkbox schedules it on your phone. No notification server is involved.</p>
