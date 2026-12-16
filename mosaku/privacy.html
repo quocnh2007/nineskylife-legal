@@ -27,10 +27,10 @@
 <body>
 <main>
   <h1>Mosaku Privacy Policy</h1>
-  <p class="meta">Last updated: 2 December 2026</p>
+  <p class="meta">Last updated: 16 December 2026</p>
 
   <div class="box">
-    <p><strong>In short:</strong> Mosaku turns your photos into puzzles on your iPhone. Your photos are never uploaded. There is no account, no server and no ads. To fix crashes and improve the game, Mosaku sends anonymous usage and crash data, and you can turn that off in Settings.</p>
+    <p><strong>In short:</strong> Mosaku turns your photos into puzzles on your iPhone. Your photos are never uploaded. There is no account and no ads, and no server ever receives your photos. To fix crashes and improve the game, Mosaku sends anonymous usage and crash data, and you can turn that off in Settings.</p>
   </div>
 
   <h2>Your photos</h2>
@@ -40,9 +40,13 @@
   <h2>Sharing puzzles with friends</h2>
   <p>Sharing only happens when you choose to, and it goes through apps you pick (Messages, AirDrop, a chat app). Mosaku has no server in between.</p>
   <ul>
-    <li><strong>QR code or link:</strong> contains the puzzle and, unless you turn it off, a tiny 16×16 mosaic preview, never the photo itself.</li>
+    <li><strong>QR code or link:</strong> contains the puzzle and, unless you turn it off, a tiny 16×16 mosaic preview, never the photo itself. The card picture shows that mosaic, unless you choose <strong>Peek</strong> or <strong>Blur</strong>, which put part of the real picture on the card you send.</li>
     <li><strong>Mosaku file:</strong> if you choose to send one, it contains the puzzle and your photo (at most 1024 px, with no location, date or device data). The photo is locked until your friend solves the puzzle. This lock only hides the picture until it is solved; it is not encryption, so only send photos you are happy for that person to see.</li>
   </ul>
+
+  <h2>Puzzles from the Mosaku website</h2>
+  <p>Some Mosaku puzzles are posted online with a link to <code>mosaku.pages.dev</code>. When you open such a link, Mosaku downloads that one puzzle file from Mosaku's website (hosted on Cloudflare Pages). Nothing from your phone is sent except the request itself. Like any website, Cloudflare sees your IP address to deliver the file; Mosaku keeps no logs. If you're offline, the puzzle still opens, just without the photo.</p>
+  <p>Puzzles you share from Mosaku use a link like <code>mosaku.pages.dev/p#…</code>. The puzzle itself is in the part after <code>#</code>, which browsers never send to any server: a friend without Mosaku sees a page with an App Store link, and Mosaku reads the puzzle on their phone. Nothing is uploaded when you share.</p>
 
   <h2>What we collect</h2>
   <p>Mosaku uses Google Firebase (Analytics, Crashlytics and Remote Config) to fix crashes and understand which parts of the game people enjoy:</p>
